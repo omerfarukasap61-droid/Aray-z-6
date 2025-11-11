@@ -1,0 +1,180 @@
+/* Genel Stil Resetleme ve Temel Ayarlar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6; /* Hafif yeşil/gri arka plan */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 1. Navbar (Üst Bar) */
+.navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #007bff; /* Ana Mavi */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar nav li {
+    margin-left: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* "Yeni Vaka Yükle" Butonu - Yeşil */
+.btn-primary {
+    background-color: #28a745; /* Medikal Yeşil */
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 2. Arama Alanı (Kaldırıldı, stiller temizlendi) */
+
+/* 3. Ana İçerik Alanı */
+.content-area {
+    display: flex;
+    margin-top: 20px;
+}
+
+/* 3a. Filtreler (Eski .categories) */
+.filters {
+    flex-basis: 25%; /* Sol bar genişliği biraz artırıldı */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    align-self: flex-start; /* İçerik uzasa bile yukarıda kal */
+}
+
+.filters h2 {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 10px;
+    color: #333;
+}
+
+#filter-form .filter-group {
+    margin-bottom: 15px;
+}
+
+#filter-form .filter-group label {
+    margin-left: 8px;
+    color: #333;
+}
+
+#filter-form input[type="checkbox"] {
+    transform: scale(1.2); /* Checkbox'ları biraz büyüt */
+}
+
+.btn-filter {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff; /* Ana Mavi */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* 3b. Vaka Listesi (Eski .listings) */
+.listings {
+    flex-basis: 73%; /* Sağ taraf genişliği */
+    margin-left: 2%;
+}
+
+.listings h2 {
+    margin-bottom: 15px;
+}
+
+.welcome-message {
+    text-align: center;
+    font-size: 1.2em;
+    color: #666;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    border: 1px dashed #ddd;
+}
+
+/* Vaka Kartı Stilleri */
+.card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    display: flex;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    background-color: #eee;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    margin-bottom: 5px;
+    color: #0056b3; /* Koyu Mavi */
+}
+
+/* Eski .price sınıfı .diagnosis oldu */
+.diagnosis {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* Eski .location sınıfı .confidence oldu */
+.confidence {
+    color: #28a745; /* Yeşil */
+    font-weight: bold;
+}

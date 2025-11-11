@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hastasindan.com - AI Vaka Sınıflandırması</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">hastasindan.com</h1>
+            <nav>
+                <ul>
+                    <li><a href="#" class="nav-link">Giriş Yap</a></li>
+                    <li><a href="#" class="nav-link">Kayıt Ol</a></li>
+                    <li><a href="#" class="btn-primary">Yeni Vaka Yükle</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container content-area">
+
+        <aside class="filters">
+            <h2>Vaka Filtreleri</h2>
+            <form id="filter-form">
+                <div class="filter-group">
+                    <input type="checkbox" id="filtre_hemogram" name="filtre" value="hemogram">
+                    <label for="filtre_hemogram">Hemogram</label>
+                </div>
+                <div class="filter-group">
+                    <input type="checkbox" id="filtre_biyokimya" name="filtre" value="biyokimya">
+                    <label for="filtre_biyokimya">Biyokimya</label>
+                </div>
+                <div class="filter-group">
+                    <input type="checkbox" id="filtre_sosyodemografik" name="filtre" value="sosyodemografik">
+                    <label for="filtre_sosyodemografik">Sosyodemografik Durum</label>
+                </div>
+                <div class="filter-group">
+                    <input type="checkbox" id="filtre_sikayet" name="filtre" value="sikayet">
+                    <label for="filtre_sikayet">Polikliniğe Başvuru Şikayeti</label>
+                </div>
+                <button type="submit" class="btn-filter">Vakaları Getir</button>
+            </form>
+        </aside>
+
+        <section class="listings">
+            <h2>Vaka Sonuçları</h2>
+
+            <div class="welcome-message">
+                <p>Hoşgeldiniz, başlamak için filtreleme yapın.</p>
+            </div>
+
+            </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
